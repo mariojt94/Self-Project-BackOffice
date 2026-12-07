@@ -73,3 +73,9 @@ export default defineConfig([
 ])
 
 ```
+run on cmd on the project folder
+docker build -t self-project-backoffice .
+
+run on cmd on the project folder
+docker run -d -p 5173:5173 --name running-bo -v %cd%:/app -v /app/node_modules self-project-backoffice
+
